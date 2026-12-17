@@ -7,3 +7,6 @@ app.include_router(activity_router)
 
 from .tools_api import router as tools_router
 app.include_router(tools_router)
+
+from .project_api import router as project_router
+app.include_router(project_router)
