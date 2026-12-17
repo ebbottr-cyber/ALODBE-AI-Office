@@ -1,0 +1,2 @@
+# Chat foundation
+Authenticated POST /api/chat and GET /api/chat/history via office.chat_app:app. React Chat component prepared but not mounted; Vite proxy and production serving still need wiring. Token held in component memory, not localStorage. History is runner records, not multi-turn context; includes internal task prompts. Localhost only until full security review. No memory injection, rate limit, streaming, session isolation or live tests. Resource admission at request start is not a hard cap. Tests not executed.
