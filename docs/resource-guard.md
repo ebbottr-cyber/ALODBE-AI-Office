@@ -1,0 +1,2 @@
+# Resource guard
+10 GiB budget, 85 percent admission threshold, 2 GiB host reserve. Estimates RSS of current process tree plus visible Ollama processes, deduplicated by PID. Shared pages may be counted more than once; detached services and inaccessible processes may be missed. This is not a hard cap, and model loading can exceed the threshold after admission. Windows Job Object isolation, dedicated Ollama instance, continuous monitoring, model benchmarks and wiring into core.resources remain pending. Run python -m scripts.resource_status from root. Tests not executed.
