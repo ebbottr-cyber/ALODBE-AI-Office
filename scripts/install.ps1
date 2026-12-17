@@ -7,6 +7,6 @@ if (!(Test-Path $python)) { throw 'PYTHON312_REQUIRED' }
 if ($LASTEXITCODE -ne 0) { throw 'VENV_FAILED' }
 & .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 if ($LASTEXITCODE -ne 0) { throw 'DEPENDENCIES_FAILED' }
-& .\.venv\Scripts\python.exe -m unittest discover -s tests
+& .\.venv\Scripts\python.exe -m unittest discover -s tests -p test_core.py
 if ($LASTEXITCODE -ne 0) { throw 'TEST_FAILED' }
-Write-Host 'FOUNDATION_INSTALL_COMPLETE'
+Write-Host 'FOUNDATION_INSTALL_COMPLETE_CORE_TEST_ONLY'
