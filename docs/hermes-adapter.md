@@ -1,0 +1,2 @@
+# Hermes compatibility gate
+Optional native CLI version probe only. Enable ALODBE_HERMES_PROBE=1 and run python -m scripts.probe_hermes. No shell, no model credentials, no task execution. Native Windows installation, isolated profile, tool sandbox, Ollama compatibility, context requirements and aggregate peak RAM must be validated before execution is enabled. Existing Ollama gateway remains unchanged. No probe or tests executed at commit time.
