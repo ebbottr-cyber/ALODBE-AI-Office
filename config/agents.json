@@ -1,0 +1,34 @@
+[
+  {
+    "id": "director",
+    "enabled": true
+  },
+  {
+    "id": "personal",
+    "enabled": true
+  },
+  {
+    "id": "researcher",
+    "enabled": true
+  },
+  {
+    "id": "business",
+    "enabled": true
+  },
+  {
+    "id": "analyst",
+    "enabled": true
+  },
+  {
+    "id": "creative",
+    "enabled": true
+  },
+  {
+    "id": "developer",
+    "enabled": true
+  },
+  {
+    "id": "operations",
+    "enabled": true
+  }
+]
