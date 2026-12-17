@@ -1,3 +1,6 @@
 from .api import app
 from .chat_api import router
 app.include_router(router)
+
+from .activity_api import router as activity_router
+app.include_router(activity_router)
