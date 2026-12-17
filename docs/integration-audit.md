@@ -1,0 +1,2 @@
+# Integration audit
+Core resource checks now delegate to aggregate RSS estimate; API health closes database and reports current version. Foundation installer runs core smoke tests only; full suite requires optional dependencies or skip handling. Remaining release blockers: full test execution, frontend build, authenticated production access, durable worker, memory context, tool dispatch, Hermes validation, search deployment, browser isolation, scheduler loop, hard memory cap and Windows deployment. No live verification performed.
