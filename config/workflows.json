@@ -1,0 +1,24 @@
+{
+  "development": [
+    "plan",
+    "inspect",
+    "implement",
+    "test",
+    "review",
+    "verify"
+  ],
+  "debugging": [
+    "reproduce",
+    "isolate",
+    "hypothesize",
+    "fix",
+    "regression_test",
+    "verify"
+  ],
+  "rules": [
+    "No fabricated test results",
+    "No deployment without approval",
+    "Preserve existing services and data",
+    "Record evidence and rollback plan"
+  ]
+}
