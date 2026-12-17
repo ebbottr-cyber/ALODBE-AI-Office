@@ -1,0 +1,2 @@
+# Organization
+Paperclip-inspired organizational design, independently implemented; no upstream code imported or service installed. Director supervises seven specialists. Capability routing is deterministic and falls back to Director. Task lifecycle and approval policy are pure functions; durable queue, API wiring, model-based routing and actual approval enforcement are pending. No claim of runtime integration yet.
