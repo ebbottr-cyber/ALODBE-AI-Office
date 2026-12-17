@@ -1,0 +1,2 @@
+# Scheduler
+Persistent UTC epoch schedules, minimum interval 15 minutes, transactional claims, missed intervals coalesced, disable future runs, linked runner results. Explicit tick only; no background service or API yet. Text-only tasks, not live price monitoring or notifications. Crash after claim leaves a running record and skips that occurrence; recovery and leases pending. Disabling does not cancel in-flight work. Resource guard is preliminary. Tests not executed.
