@@ -1,0 +1,2 @@
+# Projects and assignments
+Persistent project records, bounded listings, specialist assignments and validated task state transitions. Project tasks are separate from runner execution records until a durable worker and result linkage are implemented. No automatic execution, API, authorization, project deletion or memory injection yet. Project memory can use a future project-ID scope convention. Tests committed, not executed.
