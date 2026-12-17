@@ -1,0 +1,2 @@
+# Internet acceptance
+Search uses configured SearXNG JSON endpoint. Explicit authenticated page excerpt endpoint is separate from search snippets. Page reading remains disabled by default: enable only after verifying network isolation, DNS/redirect restrictions and approved host list. Playwright and Chromium must be installed separately. No automatic page following, login, purchases or form submissions. Live search/browser tests and source persistence remain pending.
