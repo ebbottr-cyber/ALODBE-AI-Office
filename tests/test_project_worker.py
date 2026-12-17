@@ -1,5 +1,6 @@
 import unittest
 import sqlite3
+from contextlib import closing
 import tempfile
 from pathlib import Path
 from unittest.mock import patch
@@ -10,7 +11,7 @@ class WorkerTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             path=Path(d)/"test.sqlite3"
             def connect(): return sqlite3.connect(path)
-            with connect() as db:
+            with closing(connect()) as db, db:
                 init(db)
                 db.execute("INSERT INTO projects(name,goal) VALUES('test','goal')")
                 db.execute("INSERT INTO project_tasks(project_id,agent,prompt) VALUES(1,'personal','test')")
