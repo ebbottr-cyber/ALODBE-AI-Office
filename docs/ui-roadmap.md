@@ -1,0 +1,2 @@
+# UI roadmap
+Original React UI primitives prepared for future shadcn/ui adoption. No shadcn CLI or upstream components installed yet; primitives are not wired into the current dashboard. Validate Tailwind and Vite compatibility before adopting upstream components. User priority: complete functional core, memory, task execution, tools, security and management UI first. Defer PixiJS and optional Three.js 3D office until functional acceptance tests pass. No graphics runtime required for core installation.
