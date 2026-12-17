@@ -1,13 +1,14 @@
 import json
+from contextlib import closing
 import httpx
 from fastapi import FastAPI
 from .core import ROOT, database, resources
 
-app = FastAPI(title="ALODBE AI OFFICE", version="0.1.2")
+app = FastAPI(title="ALODBE AI OFFICE", version="0.1.26")
 
 @app.get("/health")
 def health():
-    with database() as db:
+    with closing(database()) as db:
         db.execute("SELECT 1")
     return {"ok": True, "resources": resources(), "hermes_integrated": False}
 
