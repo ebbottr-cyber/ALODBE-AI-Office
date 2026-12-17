@@ -1,0 +1,2 @@
+# Persistent memory
+SQLite explicit save, scoped recall, update and logical deletion. Personal and project scopes are conventions, not authentication boundaries. No automatic memory capture, embeddings, model context injection, encryption or API yet. Do not store credentials. Logical deletion does not guarantee removal from SQLite WAL or backups. Tests committed but not run. Scope authorization and retention must precede remote access.
