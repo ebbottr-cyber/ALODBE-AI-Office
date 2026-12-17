@@ -1,0 +1,2 @@
+# Local task runner
+Connects role profiles to Ollama and stores task outcomes in SQLite. Run from repository root with python -m scripts.run_agent --agent director "Merhaba". Default model qwen3:4b is a conservative initial choice; 8B benchmark pending. No automatic downloads, tool calls, Hermes execution, public API or external mutations. Single-process locks only. Crash recovery, durable queue, authentication, retention and aggregate resource enforcement pending. Test code committed but not executed.
