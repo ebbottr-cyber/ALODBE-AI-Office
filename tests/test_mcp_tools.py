@@ -1,4 +1,7 @@
 import unittest
+from importlib.util import find_spec
+if find_spec("fastmcp") is None:
+    raise unittest.SkipTest("Optional dependency: fastmcp")
 from fastmcp import Client
 from office.mcp_tools import mcp
 
