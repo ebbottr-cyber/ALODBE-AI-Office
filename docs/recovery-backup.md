@@ -1,0 +1,2 @@
+# Recovery and backup
+Run python -m scripts.backup_office for a consistent SQLite backup with integrity check. Backups contain private data; protect directory access. No automatic retention or encryption. Run python -m scripts.recover_office --confirm-office-stopped ONLY after verifying all office processes are stopped; the flag is operator confirmation, not a process check. Interrupted jobs are marked failed, not retried. No restore automation or hard RAM limit. Tests not executed.
