@@ -1,0 +1,2 @@
+# Playwright
+Optional Chromium dependency; explicit install via scripts/install_browser.ps1. Default deny host allowlist, HTTPS, GET/HEAD only, fresh context, no downloads, one browser per process. Site permission and terms must be respected; no anti-bot bypass. Network isolation, DNS rebinding protection, websocket blocking, aggregate resource enforcement and live browser tests are still required before enabling agent access. No screenshots or interactive actions implemented. No VPS installation performed.
