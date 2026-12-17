@@ -1,0 +1,2 @@
+# Office view prototype
+CSS-based lightweight desk visualization, not PixiJS or true 3D. Authenticated polling of persisted running task counts. Stale running records after crashes can misrepresent activity. No simulated meetings or fake tasks. Low graphics default; optional CSS animation. No direct chat selection linkage, camera, avatars or FPS measurements yet. Build and live acceptance pending.
