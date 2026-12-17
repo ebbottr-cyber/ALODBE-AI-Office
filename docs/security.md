@@ -1,0 +1,2 @@
+# Security foundation
+Default-deny role/action policy, environment-token comparison and persistent approval decisions with payload hashes. Approval is a record only, not execution permission. No external action executor exists. API middleware, rate limiting, authenticated UI, expiry, single-use consumption, audit log, OS isolation and network controls remain pending. Existing API endpoints are not protected by this module yet; keep localhost only. Never commit tokens. Tests not executed.
