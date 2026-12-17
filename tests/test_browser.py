@@ -1,4 +1,7 @@
 import unittest
+from importlib.util import find_spec
+if find_spec("playwright") is None:
+    raise unittest.SkipTest("Optional dependency: playwright")
 from unittest.mock import patch
 from office.browser import allowed, read_page
 
