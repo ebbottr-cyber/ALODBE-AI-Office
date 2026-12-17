@@ -1,0 +1,2 @@
+# Artifact tools
+Local text-based XLSX, DOCX, PPTX and PDF generators. UUID filenames, bounded input, literal spreadsheet cells, Windows Arial required for PDF Unicode. No arbitrary output paths. PDF reading dependency reserved but reader not implemented. No agent tool dispatch, skill validation, download API, quota or visual QA yet. PPTX long text may overflow; spreadsheet currently one text column, not a financial model. Tests not run. Original implementation, not imported Anthropic skills.
