@@ -28,3 +28,6 @@ async def stop_worker():
         worker.cancel()
         with suppress(asyncio.CancelledError):
             await worker
+
+from .research_api import router as research_router
+app.include_router(research_router)
