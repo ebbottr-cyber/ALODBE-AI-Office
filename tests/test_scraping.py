@@ -1,4 +1,7 @@
 import unittest
+from importlib.util import find_spec
+if find_spec("scrapling") is None:
+    raise unittest.SkipTest("Optional dependency: scrapling")
 from office.scraping import extract_html, MAX_HTML_BYTES
 
 class ScrapingTests(unittest.TestCase):
