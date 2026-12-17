@@ -1,0 +1,80 @@
+[
+  {
+    "id": "spreadsheet",
+    "title": "Excel ve tablo analizi",
+    "agents": [
+      "analyst",
+      "business",
+      "personal"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "pdf",
+    "title": "PDF inceleme ve raporlama",
+    "agents": [
+      "researcher",
+      "analyst",
+      "personal"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "document",
+    "title": "Word ve rapor taslağı",
+    "agents": [
+      "personal",
+      "researcher",
+      "business",
+      "creative"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "presentation",
+    "title": "Sunum hazırlama",
+    "agents": [
+      "creative",
+      "business"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "data_analysis",
+    "title": "Veri analizi",
+    "agents": [
+      "analyst",
+      "researcher",
+      "business"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "web_research",
+    "title": "Kaynak araştırması",
+    "agents": [
+      "researcher",
+      "business",
+      "personal"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "software_testing",
+    "title": "Yazılım testleri",
+    "agents": [
+      "developer",
+      "operations"
+    ],
+    "status": "planned"
+  },
+  {
+    "id": "social_content",
+    "title": "Sosyal medya taslağı",
+    "agents": [
+      "creative",
+      "business"
+    ],
+    "status": "planned"
+  }
+]
