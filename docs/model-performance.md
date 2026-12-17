@@ -1,0 +1,2 @@
+# Performance candidate
+Allowlisted Qwen3 4B and 8B, 4096 context, 1024 output tokens, six CPU threads by default. Sequential gateway lock and keep_alive=0 retained. Benchmark manually using python -m scripts.benchmark_model --model qwen3:4b and separately 8b. Before/after RSS is not peak memory; answer quality requires review. No benchmark executed. Default remains 4B. No hard RAM cap or automatic model download. 3D office remains deferred until functional acceptance.
