@@ -1,2 +1,2 @@
 import {defineConfig} from 'vite';
-export default defineConfig({server:{host:'127.0.0.1',proxy:{'/health':'http://127.0.0.1:9130','/agents':'http://127.0.0.1:9130','/models':'http://127.0.0.1:9130'}}});
+export default defineConfig({server:{host:'127.0.0.1',proxy:{'/api':'http://127.0.0.1:9130','/health':'http://127.0.0.1:9130','/agents':'http://127.0.0.1:9130','/models':'http://127.0.0.1:9130'}}});
