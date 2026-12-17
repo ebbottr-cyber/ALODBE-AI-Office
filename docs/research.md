@@ -1,0 +1,2 @@
+# Research workflow
+Connects configured SearXNG search to the researcher role and local model runner. Returns numbered source metadata independently of generated analysis. Search snippets are not verified full-page evidence. No automatic browsing, purchasing, marketplace login or anti-bot bypass. Scrapling and Playwright remain disabled in this workflow pending network isolation. Source persistence beyond the runner prompt, citation verification, Director dispatch and live endpoint tests remain pending. Tests committed but not run.
