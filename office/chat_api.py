@@ -13,6 +13,7 @@ from .research import research
 from .security import decision
 from .model_policy import default_model
 import httpx
+from .tool_agent import execute as execute_tools
 
 router=APIRouter(prefix="/api/chat")
 class Message(BaseModel):
@@ -20,6 +21,7 @@ class Message(BaseModel):
     prompt: str = Field(min_length=1,max_length=3000)
     team: bool = False
     web: bool = False
+    tools: bool = False
     use_memory: bool = False
 
 def check(auth):
@@ -36,6 +38,10 @@ async def chat(message:Message, authorization:str|None=Header(default=None)):
     try:
         require_capacity()
         model=default_model()
+        if message.tools:
+            if message.team or message.web or message.use_memory:
+                raise HTTPException(400,"TOOL_MODE_CONFLICT")
+            return await execute_tools(message.agent,message.prompt,model)
         if message.web:
             if message.team or message.agent!="researcher" or decision(message.agent,"search")!="allowed":
                 raise HTTPException(400,"RESEARCHER_REQUIRED")
