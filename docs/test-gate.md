@@ -1,0 +1,2 @@
+# Test gate
+Optional test modules skip explicitly when dependencies are absent. Core Windows CI and frontend build workflow proposed; optional integration tests and live Ollama/SearXNG/HTTPS checks remain separate. A skipped test is not a pass. No test results verified at commit time. Run scripts/test_all.ps1 locally after foundation installation. Release remains blocked until actual results are reviewed.
