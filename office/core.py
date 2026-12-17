@@ -7,11 +7,10 @@ ROOT = Path(__file__).resolve().parents[1]
 BUDGET = 10 * 1024**3
 
 def resources():
+    from .resource_guard import snapshot
+    result = snapshot()
     vm = psutil.virtual_memory()
-    # Conservative host-wide pressure check; not a hard process-group cap.
-    used = vm.total - vm.available
-    return {"host_used_bytes": used, "host_available_bytes": vm.available,
-            "budget_bytes": BUDGET, "admit": vm.available >= 2 * 1024**3 and vm.percent < 85}
+    return {**result, "host_used_bytes": vm.total - vm.available}
 
 def database():
     folder = ROOT / "var"
