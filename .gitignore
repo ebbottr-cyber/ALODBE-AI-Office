@@ -9,3 +9,6 @@ __pycache__/
 var/
 logs/
 models/
+
+.venv-old-*/
+frontend/dist/

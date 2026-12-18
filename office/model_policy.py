@@ -2,6 +2,7 @@
 import os
 
 PROFILES={
+    "qwen2.5:7b":{"num_ctx":4096,"num_predict":512},
     "qwen3:4b":{"num_ctx":4096,"num_predict":1024},
     "qwen3:8b":{"num_ctx":4096,"num_predict":1024},
 }
